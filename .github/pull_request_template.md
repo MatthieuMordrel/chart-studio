@@ -42,10 +42,16 @@
 ...
 
 ## Schema changes (required if Database / migration touched)
-<!-- One row per table or field that is added, changed or removed, in every database the PR touches. A new or removed table gets one row per field. A changed field shows old → new in Type (or in Field for a rename). Nothing touched: n/a. -->
+<!-- One row per table or field that is added, changed or removed, in every database the PR touches. A new or removed table gets one row per field. A changed field shows old → new in Type (or in Field for a rename). An index row lists its fields in Field. Nothing touched: n/a. -->
 | Change | Database | Table | Field | Type | Purpose |
 |---|---|---|---|---|---|
-| [new table / new field / changed field / removed field / removed table] | [e.g. Convex, Postgres] | [table] | [field] | [type; changed: old → new] | [what it holds] |
+| [new table / new field / new index / changed field / removed field / removed index / removed table] | [e.g. Convex, Postgres] | [table] | [field] | [type; changed: old → new] | [what it holds] |
+
+## Environment variables (required if Config touched)
+<!-- One row per variable added, changed or removed. Never paste a value. Set? must be yes everywhere before merge. Nothing touched: n/a. -->
+| Change | Variable | Where (service and environments) | Set? |
+|---|---|---|---|
+| [new / changed / removed] | [NAME] | [e.g. Convex prod + dev, Railway preview] | [yes / missing in …] |
 
 ## Preview Links (required if UI touched)
 <!-- Fill only each of the below. Or a single line comment at the bottom if something very important to mention. Nothing else. -->
