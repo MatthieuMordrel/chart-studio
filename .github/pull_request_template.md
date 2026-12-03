@@ -41,6 +41,12 @@
 - [folder or file]
 ...
 
+## Schema changes (required if Database / migration touched)
+<!-- One row per table or field that is added, changed or removed, in every database the PR touches. A new or removed table gets one row per field. A changed field shows old → new in Type (or in Field for a rename). Nothing touched: n/a. -->
+| Change | Database | Table | Field | Type | Purpose |
+|---|---|---|---|---|---|
+| [new table / new field / changed field / removed field / removed table] | [e.g. Convex, Postgres] | [table] | [field] | [type; changed: old → new] | [what it holds] |
+
 ## Preview Links (required if UI touched)
 <!-- Fill only each of the below. Or a single line comment at the bottom if something very important to mention. Nothing else. -->
 Frontend Built Preview: [built preview link for this branch]
